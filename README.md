@@ -20,7 +20,7 @@ npm.cmd ci
 npm.cmd run cf:login
 ```
 
-Log in to the Cloudflare account that owns the existing `dry-bush-bb6b` Worker and approve Wrangler in the browser. Chrome dashboard login alone does not authenticate the CLI.
+Log in to the Cloudflare account that owns the existing `ontarget-website` Worker and approve Wrangler in the browser. Chrome dashboard login alone does not authenticate the CLI.
 
 After editing and testing the local website, publish updates with:
 
@@ -28,7 +28,7 @@ After editing and testing the local website, publish updates with:
 npm.cmd run deploy
 ```
 
-This updates the existing Worker at https://dry-bush-bb6b.allancepaulcruz22.workers.dev/ and preserves the same URL. Any custom domain attached to this Worker will serve the update too. No Git push is required.
+This updates the existing Worker at https://ontarget-website.allancepaulcruz22.workers.dev/ and preserves the same URL. Any custom domain attached to this Worker will serve the update too. No Git push is required.
 
 To validate the deployment package without publishing:
 
