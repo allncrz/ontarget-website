@@ -232,15 +232,15 @@ body.intro-ready .hero-copy.reveal {opacity:1!important;transform:none!important
 @media(prefers-reduced-motion:reduce){.site-header .nav-links,.site-header .menu-toggle span,.mobile-nav-backdrop{transition:none!important}}
 
 /* Actual project portfolio: photo and caption have separate space. */
-.projects .project-grid{grid-template-columns:minmax(0,760px);justify-content:center}
+.projects .project-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:start}
 .projects .project-card{border:1px solid #72b75a66;border-radius:15px;background:#091c1a}
-.projects .project-card>img{height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center}
+.projects .project-card>img{height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center}
 .projects .project-caption{position:static;background:#091c1a;padding:22px 24px;gap:16px}
 .projects .project-caption h3{font-size:20px;line-height:1.3;margin:0}
 .projects .project-caption p{font-size:13px;line-height:1.6;margin:6px 0 0;color:#c0d0ce}
 .projects .project-symbol{font-size:30px;flex-shrink:0}
 .projects .project-card:focus-visible{outline:3px solid var(--green);outline-offset:4px}
-.projects .project-note{text-align:center;font-size:12px;line-height:1.6;margin-top:18px}
+.projects .project-note{text-align:left;font-size:12px;line-height:1.6;margin-top:18px}
 @media(max-width:700px){.projects .project-caption{padding:18px;gap:12px}.projects .project-caption h3{font-size:18px}.projects .project-card>img{aspect-ratio:4/3}}
 /* Dedicated Services page */
 .services-page{background:#f4f7f4}
@@ -325,3 +325,33 @@ body.intro-ready .hero-copy.reveal {opacity:1!important;transform:none!important
 .contact-inline-links a:hover,.contact-directions:hover,.contact-secondary:hover{text-decoration:underline;text-underline-offset:4px}
 @media(max-width:950px){.contact-columns{gap:35px}.contact-project-panel{padding:28px}}
 @media(max-width:700px){.contact-hero{padding:42px 0}.contact-hero h1{letter-spacing:-1.2px}.contact-hero p{font-size:14px}.contact-content{padding:42px 0}.contact-columns{grid-template-columns:1fr;gap:32px}.contact-method{gap:14px}.contact-method-icon{width:38px;height:38px}.contact-phone{font-size:23px}.contact-project-panel{padding:25px}.contact-bottom>.container{display:block}.contact-bottom .btn{margin-top:22px}.contact-bottom h2{font-size:23px}}
+
+@media(min-width:701px) and (max-width:1000px){.projects .project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.projects .project-grid{grid-template-columns:1fr}}
+
+/* Compact portfolio cards with readable photo overlays. */
+.projects .project-card>img{height:230px;aspect-ratio:auto;object-fit:cover}
+.projects .project-caption{position:absolute;inset:auto 0 0;background:linear-gradient(transparent,rgba(3,18,18,.94) 38%);padding:35px 18px 18px;gap:12px}
+.projects .project-caption h3{font-size:16px;line-height:1.3}
+.projects .project-caption p{font-size:12px;line-height:1.5;margin:5px 0 0;color:#d0dfdc}
+.projects .project-symbol{font-size:27px}
+@media(max-width:700px){.projects .project-card>img{height:235px;aspect-ratio:auto}.projects .project-caption{padding:35px 18px 18px}.projects .project-caption h3{font-size:16px}}
+/* Light quote CTA preserves the homepage dark/light section rhythm. */
+.cta#quote{background:linear-gradient(115deg,#f7faf5,#edf5e9);color:#142c20;border-top:1px solid #dce8d7;border-bottom:1px solid #dce8d7;padding:44px 0}
+.cta#quote::before{display:none}
+.cta#quote .eyebrow.light{color:#31502d}
+.cta#quote h2{color:#142c20}
+.cta#quote p{color:#586d60}
+
+/* Shared banner for the four main inner pages. */
+.page-banner{position:relative;isolation:isolate;display:flex;align-items:center;min-height:290px;padding:58px 0;background:radial-gradient(ellipse at 85% 25%,#103b30 0%,transparent 60%),#061416;color:#fff}
+.page-banner>.container{position:relative;z-index:1}
+.page-banner .eyebrow{margin-bottom:18px;font-size:11px;letter-spacing:2.5px;color:#c7d9d1}
+.page-banner h1{font-size:clamp(34px,4vw,50px);line-height:1.12;letter-spacing:-1.6px;font-weight:850;margin:0 0 18px;color:white}
+.page-banner p{font-size:15px;line-height:1.75;max-width:720px;margin:0;color:#c2d3cb}
+@media(max-width:700px){.page-banner{min-height:250px;padding:42px 0}.page-banner h1{font-size:34px;letter-spacing:-1px}.page-banner p{font-size:14px}.page-banner .eyebrow{font-size:10px;letter-spacing:2px}}
+
+.projects-page .projects{background:#f5f8f5;color:#152c20;padding:60px 0}
+.projects-page .projects::before{display:none}
+.projects-page .projects .project-note{color:#65736b}
+@media(max-width:700px){.projects-page .projects{padding:42px 0}}
