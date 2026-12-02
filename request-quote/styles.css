@@ -1,0 +1,5 @@
+/* Layout adjustments limited to Request a Quote. */
+.quote-request-page #quote-details .inquiry-layout{gap:48px;align-items:start}
+.quote-request-page #quote-details .inquiry-layout>div{max-width:470px}
+.quote-request-page #quote-details .inquiry-layout>div>p{margin-bottom:0;line-height:1.75}
+@media(max-width:700px){.quote-request-page #quote-details .inquiry-layout{gap:28px}}
