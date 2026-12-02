@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "dry-bush-bb6b",
+  "account_id": "cd9f938f05e387f312d85ac6275fb80f",
+  "compatibility_date": "2026-12-02",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./.cloudflare-assets"
+  }
+}

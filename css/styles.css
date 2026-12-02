@@ -359,3 +359,9 @@ body.intro-ready .hero-copy.reveal {opacity:1!important;transform:none!important
 /* Original circular loader with a rounded company logo at its center. */
 #preloader .loader-logo-disc{width:52px;height:52px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 0 16px #54f20c20}
 #preloader .loader-logo-disc .loader-center-logo{display:block;width:34px;height:34px;max-width:none;object-fit:contain;object-position:center;padding:0;border-radius:0;background:transparent;box-shadow:none}
+
+/* Full-height, gradual photo fade keeps project captions legible. */
+.projects .project-card::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(3,16,16,0) 25%,rgba(3,16,16,.04) 40%,rgba(3,16,16,.18) 55%,rgba(3,16,16,.48) 70%,rgba(3,16,16,.82) 86%,rgba(3,16,16,.96) 100%)}
+.projects .project-caption{z-index:1;background:none;padding:35px 18px 18px}
+.projects .project-caption h3{text-shadow:0 1px 6px #0008}
+.projects .project-caption p{color:#e0eae7;text-shadow:0 1px 5px #0008}
